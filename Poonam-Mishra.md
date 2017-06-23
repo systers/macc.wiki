@@ -53,31 +53,35 @@ The work is going smoothly, I have edited my timeline a bit. And the mentors wer
 ### Weekly Status Report for Week 2 (June 06 - June 12)
 1. **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+A new week, new enthusiasm after the weekend! I learned some new things this week, with a lot of focus on understanding basics.
+
+*  This week was really fun, for I had a lot of creativity used to understand what a [geckodriver](http://toolsqa.com/selenium-webdriver/how-to-use-geckodriver/) is, what's its importance for the automated tests, and how is this different from using Firefox in Windows. So, Linux uses a driver ( like Gecko and Chromium ) to start their browsers. I had a in-depth understanding of what these drivers are, and how does Selenium recognize the browser with these. 
+
+* The coding part - the primitive automated tests! While my developer friends were revamping the website design, I thought it would be a great idea to test the front-end functionalities while the work is ongoing. This included writing tests for headers, footers and the dashboard page :)
 
 2. **What issues or roadblocks have you encountered this week?**
 
-TBD
+The main problem was setting up the correct Selenium version along with the geckodriver and the Ubuntu version compatibility. 
 
 3. **Have they been resolved, and if so, how?**
 
-TBD
+A bit of googling resolved the issue.
 
 4. **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+No roadblocks exist anymore with regards to the functional testing setup.
 
 5. **Is further assistance necessary to resolve existing issues?**
 
-TBD
+No. 
 
 6. **What do you plan to accomplish next week?**
 
-TBD
+Next week I plan to write the tests for models and start with the intermediate level unit testing
 
 7. **How does your progress compare to your project schedule?**
 
-TBD
+The work is on schedule, with a few interchanges in the deadlines.
 
 ***
 ### Weekly Status Report for Week 3 (June 13 - June 19)
