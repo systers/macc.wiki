@@ -87,31 +87,35 @@ The work is on schedule, with a few interchanges in the deadlines.
 ### Weekly Status Report for Week 3 (June 13 - June 19)
 1. **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+* This week my major focus was on intermediate level unit testing. This involved writing unit tests for the major models - users, Pcuser, Pcsa posts etc. This is done via defining a set up function which initiated all the information required to create models. After that, there are a bunch of assertion statements which just check whether what we want as to show to users as a developer is what's shown or not.
+
+* There are not only correct assertions to be made, sometimes we need to see that there are no redundant values in the database, for the sake of which we count a specific types of objects made, or assert negatives and then prove that they are still not there.
+
+* Hence all in all, I wrote positive, negative and redundancy tests for the Django based user models, expanded them to Pcuser and Pcsapost models as well. 
 
 2. **What issues or roadblocks have you encountered this week?**
 
-TBD
+My third week had the major number of roadblocks - for there was an update to be performed related to the Django version, and hence the field types of the new models would lead to the entire change in how the database exists.
 
 3. **Have they been resolved, and if so, how?**
 
-TBD
+No, the issue still persists and I am also contributing to solve the problems in the upgrades. For this purpose, I moved to work with the MACC people more specifically this week just to work with the updates and follow a test driven development approach while we're moving the project to a new version.
 
 4. **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+The same roadblock still exists to some extent, but we're constantly addressing it!
 
 5. **Is further assistance necessary to resolve existing issues?**
 
-TBD
+My mentors and [admin](https://github.com/MeepyMay) are really helpful and almost always available to clear the doubts I get.
 
 6. **What do you plan to accomplish next week?**
 
-TBD
+Intermediate functional testing along with all the redirection tests, checking the status codes.
 
 7. **How does your progress compare to your project schedule?**
 
-TBD
+The work was slower and a bit behind the schedule. But I am sure once the upgrade has been made, our work will become much faster.
 
 ***
 ### Weekly Status Report for Week 4 (June 20 - June 26)
