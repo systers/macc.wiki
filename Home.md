@@ -1,8 +1,8 @@
-#**MACC API Documentation**
+# MACC API Documentation
 
 This documentation is for the API that MACC uses to communicate with other mobile applications.
 
-###**URLs**
+### URLs
 
 1. URL to store users of MACC -/api/users
 2. URL to store users of Malaria app -/api/malari_users
